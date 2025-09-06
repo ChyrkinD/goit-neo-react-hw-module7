@@ -1,0 +1,34 @@
+.contact {
+    border: 2px solid black;
+    border-radius: 5px;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 250px;
+}
+
+.label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.label:first-of-type {
+    margin-bottom: 5px;
+}
+
+.button {
+    background-color: #f8f9fa;
+    border: 1px solid black;
+    border-radius: 4px;
+    padding: 6px 12px;
+    font-size: 14px;
+    cursor: pointer;
+    align-self: center;
+    margin-top: 3px;
+}
+
+.button:hover {
+    background-color: #e9ecef;
+}
